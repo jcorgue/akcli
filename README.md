@@ -1,9 +1,9 @@
 # akcli
 
-[![Pactester latest version](https://img.shields.io/pypi/v/akcli.svg)](https://pypi.org/project/akcli/)
-[![CI tests status](https://github.com/jvicg/akcli/actions/workflows/tests.yml/badge.svg)](https://github.com/jvicg/akcli/actions/workflows/tests.yml)
+[![akcli latest version](https://img.shields.io/pypi/v/akcli.svg)](https://pypi.org/project/akcli/)
+[![CI tests status](https://github.com/jcorgue/akcli/actions/workflows/tests.yml/badge.svg)](https://github.com/jcorgue/akcli/actions/workflows/tests.yml)
 [![Current available Python versions](https://img.shields.io/pypi/pyversions/akcli.svg)](https://pypi.org/project/akcli/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](jvicg/akcli/blob/main/LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/jcorgue/akcli/blob/main/LICENSE)
 
 A modern command-line interface for interacting with Akamai's API.
 
@@ -12,7 +12,7 @@ working with Akamai's API directly. It exposes a set of commands to interact wit
 Akamai API endpoints, providing a fast and intuitive way to work with the platform without
 leaving the terminal.
 
-![akcli demo gif](https://raw.githubusercontent.com/jvicg/akcli/main/docs/source/_static/demo.gif)
+![akcli demo gif](https://raw.githubusercontent.com/jcorgue/akcli/main/docs/source/_static/demo.gif)
 
 ## Features
 
@@ -32,7 +32,7 @@ pip install akcli
 ```
 
 Alternatively, you may download the wheel file from the
-[releases page](https://github.com/jvicg/akcli/releases).
+[releases page](https://github.com/jcorgue/akcli/releases).
 
 ## Quick start
 
@@ -56,4 +56,4 @@ Full documentation is available on [Read the Docs](https://akcli.readthedocs.io)
 
 This project is licensed under the MIT License.
 You are free to use, modify, and distribute this software under the terms of the license.
-See the [LICENSE](https://github.com/jvicg/akcli/blob/main/LICENSE) file for full details.
+See the [LICENSE](https://github.com/jcorgue/akcli/blob/main/LICENSE) file for full details.

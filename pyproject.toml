@@ -6,11 +6,11 @@ build-backend = "poetry_dynamic_versioning.backend"
 name = "akcli"
 version = "0.0.0" # Just a placeholder since dynamic versioning is enabled
 description = "Command-line interface to make requests to Akamai API."
-authors = ["Javier Correa Guerrero <jcorreag@pm.me>"]
+authors = ["Javier Correa Guerrero <jcorgue@pm.me>"]
 license = "MIT"
 readme = "README.md"
-homepage = "https://github.com/jvicg/akcli"
-repository = "https://github.com/jvicg/akcli"
+homepage = "https://github.com/jcorgue/akcli"
+repository = "https://github.com/jcorgue/akcli"
 packages = [
   { include = "akcli" }
 ]

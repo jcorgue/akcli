@@ -13,7 +13,7 @@ How can I contribute?
 Reporting bugs
 ~~~~~~~~~~~~~~
 
-If you discover a bug, please check the `existing issues <https://github.com/jvicg/akcli/issues>`_
+If you discover a bug, please check the `existing issues <https://github.com/jcorgue/akcli/issues>`_
 to see if it has already been reported. If not, open a new issue with the following details:
 
 - **Title**: A concise summary of the bug.
@@ -25,7 +25,7 @@ Suggesting enhancements
 
 To propose an enhancement:
 
-1. Check that it hasn't already been suggested in the `existing issues <https://github.com/jvicg/akcli/issues>`_.
+1. Check that it hasn't already been suggested in the `existing issues <https://github.com/jcorgue/akcli/issues>`_.
 2. Open a new issue with a clear title and a detailed explanation of the proposed improvement.
 
 Submitting pull requests

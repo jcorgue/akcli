@@ -83,7 +83,7 @@ API errors
    The HTTP method used is not allowed for the endpoint. This is likely an internal ``akcli``
    issue.
 
-   - Please open an issue on `GitHub <https://github.com/jvicg/akcli/issues>`_.
+   - Please open an issue on `GitHub <https://github.com/jcorgue/akcli/issues>`_.
 
 **Invalid response** (exit code 13)
    The API returned a response that ``akcli`` could not parse.
@@ -95,7 +95,7 @@ API errors
    An unhandled error occurred during the request.
 
    - Check your network connectivity and retry.
-   - If the issue persists, open an issue on `GitHub <https://github.com/jvicg/akcli/issues>`_.
+   - If the issue persists, open an issue on `GitHub <https://github.com/jcorgue/akcli/issues>`_.
 
 Configuration errors
 --------------------

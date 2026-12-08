@@ -5,14 +5,14 @@ Release |version|
 .. image:: https://img.shields.io/pypi/v/akcli.svg
    :target: https://pypi.org/project/akcli/
    :alt: Pactester latest version
-.. image:: https://github.com/jvicg/akcli/actions/workflows/tests.yml/badge.svg
-   :target: https://github.com/jvicg/akcli/actions/workflows/tests.yml
+.. image:: https://github.com/jcorgue/akcli/actions/workflows/tests.yml/badge.svg
+   :target: https://github.com/jcorgue/akcli/actions/workflows/tests.yml
    :alt: CI tests status
 .. image:: https://img.shields.io/pypi/pyversions/akcli.svg
    :target: https://pypi.org/project/akcli/
    :alt: Current available Python versions
 .. image:: https://img.shields.io/badge/License-MIT-blue.svg
-   :target: https://github.com/jvicg/akcli/blob/main/LICENSE
+   :target: https://github.com/jcorgue/akcli/blob/main/LICENSE
    :alt: License: MIT
 
 A modern command-line interface for interacting with Akamai's API, built for engineers who work with Akamai on a daily basis.
@@ -47,7 +47,7 @@ Installation
    pip install akcli
 
 Alternatively, you may download the wheel file from the
-`releases page <https://github.com/jvicg/akcli/releases>`_.
+`releases page <https://github.com/jcorgue/akcli/releases>`_.
 
 Requirements
 ------------
@@ -70,4 +70,4 @@ License
 
 This project is licensed under the MIT License.
 You are free to use, modify, and distribute this software under the terms of the license.
-See the `LICENSE <https://github.com/jvicg/akcli/blob/main/LICENSE>`_ file for full details.
+See the `LICENSE <https://github.com/jcorgue/akcli/blob/main/LICENSE>`_ file for full details.
